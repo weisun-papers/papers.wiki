@@ -7,7 +7,7 @@ Today’s platforms surface a wealth of recommendations—highlighting inefficie
 It comes from knowing **when to act, when to adapt, and—critically—when to challenge what looks “optimal.”**
 
 ⚖️ **Data Shows. Leaders Decide.**
-
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/605b9c77-e0d5-4bfb-acd0-ce6376068981" />
 ---
 
 ## Common Scenarios
